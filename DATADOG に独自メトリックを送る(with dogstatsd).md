@@ -23,6 +23,7 @@
 
 ```
 from statsd import statsd
+statsd.connect('localhost', 8125)
 statsd.increment('メトリックのキー文字列')
 ```
 
