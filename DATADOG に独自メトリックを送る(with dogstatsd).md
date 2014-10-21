@@ -3,8 +3,12 @@
 - CentOS 6.5 (minimal based)
 - datadog-agent-5.0.0-496.x86_64
 
-##準備
+##Python の場合
 
+#####準備
+
+まず、パッケージをインストールする。    
+  
 [Get Started with Datadog](http://docs.datadoghq.com/) → [2. Dive into Metrics!](http://docs.datadoghq.com/guides/metrics/) → Setup にあるが、
 
 ```
@@ -13,7 +17,7 @@
 
 これだけ。
 
-##送信方法(Python の場合)
+#####送信方法
 
 同ページにあるとおり。
 
