@@ -7,3 +7,12 @@
 ```
 
 これだけ。
+
+##送信方法(Python)
+
+同ページにあるとおり。
+
+```
+from statsd import statsd
+statsd.increment('メトリックのキー文字列')
+```
