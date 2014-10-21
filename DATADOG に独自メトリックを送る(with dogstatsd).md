@@ -25,3 +25,5 @@
 from statsd import statsd
 statsd.increment('メトリックのキー文字列')
 ```
+
+ウェブインターフェイスを見ていると、勝手にグラフが増える。
