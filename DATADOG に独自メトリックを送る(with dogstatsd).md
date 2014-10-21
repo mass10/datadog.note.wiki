@@ -23,7 +23,7 @@
 
 ```
 from statsd import statsd
-statsd.connect('localhost', 8125)
+statsd.connect('localhost', 8125) #デフォルトならばこの行は必要なし
 statsd.increment('メトリックのキー文字列')
 ```
 
