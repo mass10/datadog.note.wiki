@@ -1,14 +1,13 @@
-#agent checks
+##準備
 
 下のようにファイルを配置
 
 ```
-# find /etc/dd-agent/ -name 'hello*'
 /etc/dd-agent/checks.d/hello.py
 /etc/dd-agent/conf.d/hello.yaml
 ```
 
-テスト
+##テスト
 
 ```
 # /etc/init.d/datadog-agent configtest
