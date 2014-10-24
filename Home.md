@@ -1,1 +1,3 @@
-Welcome to the datadog.note wiki!
+- [DATADOG をインストールする]()
+- [DATADOG に独自メトリックを送る(with dogstatsd)]()
+- [独自メトリックの作成]()
