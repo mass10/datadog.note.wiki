@@ -3,6 +3,8 @@
 - CentOS 6.5 (minimal based)
 - datadog-agent-5.0.0-496.x86_64
 
+※DATADOG(の AGENT)をインストールしてあることが前提。
+
 ##Python の場合
 
 #####準備
