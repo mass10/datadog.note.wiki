@@ -4,7 +4,7 @@
 
 #####操作
 
-app.datadoghq.com からログインし、[Integrations] -> [Agent] から OS を選択する。   
+https://app.datadoghq.com からログインし、[Integrations] -> [Agent] から OS を選択する。   
    
 ここで表示されたものを下記のようにターミナルに貼り付けるだけ。実際は上記の画面に表示された文字列を貼り付けること。下記が最新とは限らない。
 
