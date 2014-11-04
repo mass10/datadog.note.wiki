@@ -2,7 +2,7 @@
 
 - CentOS 6.5 (minimal based)
 
-#####操作
+##インストール
 
 https://app.datadoghq.com からログインし、[Integrations] -> [Agent] から OS を選択する。   
    
